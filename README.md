@@ -24,7 +24,7 @@ Landing page modern untuk furniture e-commerce dengan animasi halus dan integras
 
 1. Clone repository
    ```bash
-   git clone https://github.com/username/SkwnFrontendDev-1-NamaAnda.git
+   git clone https://github.com/Drytok/SkwnFrontendDev-1-DerryFrediansa.git
    ```
 2.Buka index.html di browser
 Atau jalankan dengan live server
